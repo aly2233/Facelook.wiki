@@ -1,17 +1,20 @@
+# HTML
+* `GET / StaticPagesController#root`
+# API Endpoints
 ## Users
-* `GET /api/users`
-* `GET /api/users/:id`
-* `POST /api/users`
-* `DELETE /api/users/:id`
-* `PATCH /api/users/:id`
+* `GET /api/users` - Returns front page of all users
+* `GET /api/users/:id` - Returns a user's profile page
+* `POST /api/users` - Create a user
+* `DELETE /api/users/:id` - Delete a user
+* `PATCH /api/users/:id` - Update a user
 ## Posts
-* `POST /api/posts`
-* `DELETE /api/posts/:id`
-* `PATCH /api/posts/:id`
+* `POST /api/posts` - Create a post
+* `DELETE /api/posts/:id` - Delete a post
+* `PATCH /api/posts/:id` - Updates a post
 ## Comments
-* `POST /api/comments`
-* `DELETE /api/comments/:id`
-* `PATCH /api/comments/:id`
+* `POST /api/comments` - Create a comment
+* `DELETE /api/comments/:id` - Delete a comment
+* `PATCH /api/comments/:id` - Update a comment
 ## Session
-* `POST /api/session`
-* `DELETE /api/session`
+* `POST /api/session` - Start new session
+* `DELETE /api/session` - Ends session
