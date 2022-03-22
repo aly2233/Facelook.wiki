@@ -15,6 +15,10 @@
 * `POST /api/comments` - Create a comment
 * `DELETE /api/comments/:id` - Delete a comment
 * `PATCH /api/comments/:id` - Update a comment
+## Likes
+* `POST /api/posts/:postId/likes` - Likes a post
+* `POST /api/comments/:commentId/likes` - Likes a comment
+* `DELETE /api/likes/:id` - Removes a like
 ## Session
 * `POST /api/session` - Start new session
 * `DELETE /api/session` - Ends session
